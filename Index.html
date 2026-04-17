@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciência das Palavras Pro</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <div class="logo">🧬</div>
+            <h1>Ciência das Palavras</h1>
+            <p>Combine Química, Física e Astronomia</p>
+        </header>
+
+        <section class="input-section">
+            <input type="text" id="userInput" placeholder="Digite aqui..." oninput="processWord()">
+            
+            <div class="button-group">
+                <button class="btn btn-praise" onclick="insertWord('lindona')">Elogios ✨</button>
+                <button class="btn btn-roast" onclick="insertWord('banana')">Ofensas 🙊</button>
+                <button class="btn btn-nerd" onclick="insertWord('queijo joao')">Mix Científico 🧠</button>
+                <button class="btn btn-copy" onclick="copyElementNames()">Copiar Nomes 📋</button>
+            </div>
+        </section>
+
+        <section class="display-section">
+            <h2 id="wordTitle"></h2>
+            <div id="elementsGrid" class="elements-grid"></div>
+        </section>
+
+        <footer>
+            <div class="legend">
+                <span class="dot qm"></span> Química 
+                <span class="dot mt"></span> Matemática 
+                <span class="dot fs"></span> Física 
+                <span class="dot as"></span> Astro
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank">GitHub</a> | 
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
