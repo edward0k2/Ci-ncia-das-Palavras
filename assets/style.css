@@ -121,6 +121,8 @@ footer { margin-top: 50px; padding-bottom: 20px; }
 .footer-links a { color: #3498db; text-decoration: none; font-weight: bold; transition: color 0.2s; }
 .footer-links a:hover { color: #2980b9; }
 
+.footer-credits { margin-top: 15px; font-size: 0.85rem; color: #636e72; font-weight: 500; }
+
 @media (max-width: 600px) {
     .card { width: 85px; height: 120px; }
     .symbol { font-size: 1.8rem; }
